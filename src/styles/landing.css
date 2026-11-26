@@ -1,0 +1,209 @@
+/* Keyword landing pages (/website-design-dubai, /website-design-uae, /3d-website-design) */
+.lp-hero {
+  min-height: 92svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 26px;
+  padding-top: 150px;
+  padding-bottom: clamp(80px, 11vh, 120px);
+}
+.crumbs ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: var(--f-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+.crumbs li + li::before {
+  content: "/";
+  margin-right: 10px;
+  color: rgba(142, 154, 176, 0.5);
+}
+.crumbs a:hover {
+  color: var(--ice);
+}
+.crumbs [aria-current] {
+  color: var(--ice);
+}
+.lp-title {
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: clamp(52px, 9.2vw, 156px);
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+  max-width: 12ch;
+}
+.lp-title em .wi {
+  font-family: var(--f-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  background: linear-gradient(100deg, var(--ice), var(--ion) 70%, #c6f5ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.06em;
+}
+.lp-lede {
+  max-width: 58ch;
+}
+
+.lp-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+  gap: 40px 80px;
+  align-items: start;
+}
+.lp-prose {
+  display: grid;
+  gap: 22px;
+  font-size: clamp(17px, 1.3vw, 19px);
+  line-height: 1.7;
+  color: rgba(234, 242, 255, 0.82);
+}
+.lp-prose p {
+  max-width: 62ch;
+}
+
+.lp-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.lp-card {
+  padding: 30px;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background: var(--glass);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.lp-card h3 {
+  font-family: var(--f-display);
+  font-weight: 600;
+  font-size: 24px;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-top: 18px;
+}
+.lp-card p {
+  color: var(--mist);
+  font-size: 15.5px;
+}
+.lp-n {
+  font-family: var(--f-mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ion);
+}
+
+.lp-process .sec-head p a {
+  color: var(--ion);
+  border-bottom: 1px solid rgba(127, 230, 255, 0.4);
+}
+.lp-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+}
+.lp-steps li {
+  padding: 28px 24px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.lp-steps li + li {
+  padding-left: 24px;
+  border-left: 1px solid var(--line);
+}
+.lp-steps h3 {
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: 34px;
+  letter-spacing: -0.03em;
+}
+.lp-steps p {
+  color: var(--mist);
+  font-size: 15px;
+}
+
+.lp-cta {
+  padding-bottom: clamp(90px, 12vh, 140px);
+}
+.lp-cta .hero-ctas {
+  margin-top: 44px;
+}
+.lp-related {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 24px;
+  margin-top: 60px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+.lp-related ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.lp-related a {
+  display: inline-flex;
+  height: 40px;
+  align-items: center;
+  padding: 0 16px;
+  border-radius: 99px;
+  border: 1px solid var(--line);
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+.lp-related a:hover {
+  border-color: var(--ion);
+}
+
+@media (max-width: 1100px) {
+  .lp-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .lp-steps {
+    grid-template-columns: 1fr 1fr;
+    row-gap: 30px;
+  }
+  .lp-steps li:nth-child(3) {
+    padding-left: 0;
+    border-left: 0;
+  }
+}
+@media (max-width: 899px) {
+  .lp-intro-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .lp-grid,
+  .lp-steps {
+    grid-template-columns: 1fr;
+  }
+  .lp-steps li + li {
+    padding-left: 0;
+    border-left: 0;
+  }
+  .lp-steps li {
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 24px;
+  }
+}
+.nf-em {
+  font-family: var(--f-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--ion);
+}

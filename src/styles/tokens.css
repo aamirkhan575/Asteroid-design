@@ -1,0 +1,21 @@
+/* Design tokens. Colours, type and spacing. Fonts are provided by next/font in app/fonts.ts. */
+/* Layout idea: one continuous descent through space. A single WebGL asteroid travels beside the content
+   from cold orbit (ice + ion blue) to atmospheric entry (ember) as the visitor scrolls toward "Impact". */
+:root {
+  --ink: #04050a;
+  --ink-2: #0a0e18;
+  --ice: #eaf2ff;
+  --mist: #8e9ab0;
+  --ion: #7fe6ff;
+  --ember: #ff6a3d;
+  --line: rgba(234, 242, 255, 0.12);
+  --glass: rgba(10, 14, 24, 0.52);
+  --f-display: var(--font-syne), "Syne", "Helvetica Neue", Arial, sans-serif;
+  --f-serif: var(--font-instrument-serif), "Instrument Serif", "Times New Roman", serif;
+  --f-body: var(--font-geist-sans), "Geist", "Helvetica Neue", Arial, sans-serif;
+  --f-mono: var(--font-geist-mono), "Geist Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --f-ar: var(--font-plex-arabic), "IBM Plex Sans Arabic", "Geeza Pro", Tahoma, sans-serif;
+  --pad: clamp(20px, 4.2vw, 72px);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  color-scheme: dark;
+}

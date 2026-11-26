@@ -1,0 +1,202 @@
+/* Reset and base elements */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  background: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+html.is-loading,
+html.is-loading body {
+  overflow: hidden;
+}
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--ice);
+  font-family: var(--f-body);
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+html.has-cursor,
+html.has-cursor * {
+  cursor: none !important;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+}
+img,
+svg,
+canvas {
+  display: block;
+  max-width: 100%;
+}
+h1,
+h2,
+h3 {
+  margin: 0;
+  font-weight: inherit;
+  text-wrap: balance;
+}
+p {
+  margin: 0;
+}
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+em {
+  font-style: normal;
+}
+::selection {
+  background: var(--ion);
+  color: var(--ink);
+}
+:focus-visible {
+  outline: 2px solid var(--ion);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+.skip {
+  position: fixed;
+  left: 16px;
+  top: -60px;
+  z-index: 200;
+  background: var(--ice);
+  color: var(--ink);
+  padding: 10px 16px;
+  border-radius: 99px;
+  transition: top 0.3s;
+}
+.skip:focus {
+  top: 16px;
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+address {
+  font-style: normal;
+}
+/* The intro loader and hidden-before-reveal states only apply when JavaScript runs (html.js is set inline in <head>). */
+html:not(.js) #loader {
+  display: none;
+}
+
+/* ---------- canvas ---------- */
+#gl {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 0;
+}
+.no-gl #gl {
+  display: none;
+}
+.no-gl body {
+  background:
+    radial-gradient(60% 50% at 75% 30%, rgba(127, 230, 255, 0.18), transparent 70%),
+    radial-gradient(50% 60% at 15% 80%, rgba(255, 106, 61, 0.12), transparent 70%), var(--ink);
+}
+
+/* ---------- shared ---------- */
+main {
+  position: relative;
+  z-index: 2;
+}
+section {
+  position: relative;
+  padding: clamp(110px, 16vh, 180px) var(--pad);
+}
+.label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-family: var(--f-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mist);
+}
+.label b {
+  font-weight: 500;
+  color: var(--ion);
+}
+.label::after {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background: var(--line);
+}
+.h2 {
+  font-family: var(--f-display);
+  font-weight: 700;
+  font-size: clamp(42px, 6.4vw, 104px);
+  line-height: 0.95;
+  letter-spacing: -0.035em;
+  margin-top: 22px;
+}
+.h2 em,
+.hero-title em,
+.contact-title em {
+  font-family: var(--f-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  background: linear-gradient(100deg, var(--ice), var(--ion) 60%, #c6f5ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  padding-right: 0.06em;
+}
+.sec-head {
+  display: grid;
+  grid-template-columns: 1fr minmax(260px, 420px);
+  gap: 40px 60px;
+  align-items: end;
+  margin-bottom: clamp(56px, 8vw, 110px);
+}
+.sec-head p {
+  color: var(--mist);
+  font-size: 17px;
+  max-width: 42ch;
+}
+.h2 em .wi,
+.hero-title em .ch,
+.contact-title em {
+  background: linear-gradient(100deg, var(--ice), var(--ion) 70%, #c6f5ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.w {
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top;
+  padding: 0 0.05em 0.18em;
+  margin: 0 -0.05em -0.18em;
+}
+.wi {
+  display: inline-block;
+  will-change: transform;
+}
