@@ -10,7 +10,7 @@ export const hero = {
   /** The H1 is the keyword-bearing line; the large display line below is visual. */
   h1: "Live from Abu Dhabi",
   display: { first: "Premiun", second: "Design", em: "Studio." },
-  lede: "We design and build immersive 3D websites that pull people in, hold their attention and leave a mark on your market.",
+  lede: "We design world-class websites that hold attention and leave a mark on your business.",
   soundHint: "Turn on sound for the full experience",
 };
 

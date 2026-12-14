@@ -40,12 +40,12 @@ export function Hero() {
         </div> */}
       </div>
 
-      <button className="sound-hint" id="soundHint" type="button" data-hero-fade>
+      {/* <button className="sound-hint" id="soundHint" type="button" data-hero-fade>
         <span className="ring" aria-hidden="true">
           <SpeakerIcon />
         </span>
         {hero.soundHint}
-      </button>
+      </button> */}
 
       <div className="scroll-cue" aria-hidden="true">
         <span>Scroll to explore studio</span>

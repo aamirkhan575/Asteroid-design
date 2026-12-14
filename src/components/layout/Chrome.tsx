@@ -51,7 +51,7 @@ export function Loader() {
 export function Hud() {
   return (
     <div className="hud" aria-hidden="true">
-      <div className="hud-l">
+      {/* <div className="hud-l">
         <span>
           <i className="dot" />
           Distance to impact
@@ -60,7 +60,7 @@ export function Hud() {
         <i className="sep" />
         <span>Velocity</span>
         <b id="hudVel">11.2 km/s</b>
-      </div>
+      </div> */}
       <div className="hud-r">
         {hudNav.map((item) => (
           <a key={item.scene} href={item.href} data-hud={item.scene} data-scroll tabIndex={-1}>
