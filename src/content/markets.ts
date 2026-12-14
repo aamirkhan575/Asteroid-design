@@ -14,12 +14,11 @@ export const markets: Market[] = [
 
 /** Words in the scrolling marquee. */
 export const marqueeCities = [
-  "Abu Dhabi",
-  "Dubai",
-  "Sharjah",
-  "Umm Al Quwain",
-  "Al Ain",
-  "Fujairah",
-  "Ras Al Khaimah",
-  "Ajman",
+  "Website Design",
+  "Mobile App",
+  "Desktop App",
+  "UI/UX",
+  "Graphics",
+  "Branding",
+  "Social Media",
 ];
