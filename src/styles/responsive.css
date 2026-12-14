@@ -1,15 +1,6 @@
 /* Responsive overrides (kept together so breakpoints are easy to audit) */
 /* ---------- responsive ---------- */
 @media (max-width: 1100px) {
-  .lab-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-  .lab-grid > li:nth-child(n) {
-    margin-top: 0;
-  }
-  .lab-grid > li:nth-child(even) {
-    margin-top: 60px;
-  }
   .ft-console {
     grid-template-columns: 1fr 1fr;
   }
@@ -74,12 +65,55 @@
   .svc .go {
     display: none;
   }
-  .lab-grid {
-    grid-template-columns: 1fr;
-    gap: 48px;
+  .work-item {
+    position: relative;
+    top: auto;
+    margin-bottom: 64px;
   }
-  .lab-grid > li:nth-child(n) {
-    margin-top: 0;
+  .work-inner {
+    padding: 22px 0 0;
+    box-shadow: none;
+    clip-path: none;
+    background: none;
+  }
+  .work-top {
+    grid-template-columns: auto 1fr;
+    gap: 10px 16px;
+    margin-bottom: 16px;
+  }
+  .work-title {
+    grid-column: 1/-1;
+    grid-row: 2;
+  }
+  .work-meta {
+    justify-self: end;
+    padding-bottom: 0;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    white-space: normal;
+    gap: 8px;
+  }
+  .work-n {
+    padding-bottom: 0;
+    align-self: center;
+  }
+  .work-cover {
+    height: auto;
+    aspect-ratio: 4/3.4;
+    border-radius: 18px;
+  }
+  .work-bar {
+    height: 30px;
+  }
+  .work-shot {
+    inset: 30px 0 0;
+  }
+  .work-foot {
+    padding-right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 16px;
   }
   .contact-grid {
     grid-template-columns: 1fr;

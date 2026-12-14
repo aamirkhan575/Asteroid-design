@@ -47,8 +47,11 @@ export type LabProject = {
   status: "Live" | "Concept" | "Unofficial concept";
   url: string;
   description: string;
-  /** Which generative artwork the card draws (experience/modules/lab-art.ts). */
-  art: "velare" | "token" | "fasset" | "chain" | "arsh" | "wallet";
+  /**
+   * Screenshot of the live site in /public/work. Use a full-page capture about 1800px wide:
+   * on hover the image scrolls inside its frame, so taller captures give a longer preview.
+   */
+  image: { src: string; width: number; height: number };
 };
 
 export type Market = { name: string; latitude: number; longitude: number };
