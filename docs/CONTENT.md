@@ -17,16 +17,16 @@ Updating these three numbers changes the header menu, contact section, footer, f
 
 ## Home page: `src/content/home.ts`
 
-| Export          | Section                                                           |
-| --------------- | ----------------------------------------------------------------- |
-| `hero`          | H1 (keyword line), Arabic line, display headline, intro paragraph |
-| `manifesto`     | Studio statement and the four facts                               |
-| `services`      | Six service rows (`hue` tints the 3D asteroid on hover)           |
-| `processPhases` | Four process cards                                                |
-| `labProjects`   | Lab concept cards (`art` picks the generative artwork)            |
-| `plans`         | Pricing packages (also used in JSON-LD offers and `llms.txt`)     |
-| `homeFaqs`      | FAQ (also used in `FAQPage` JSON-LD)                              |
-| `contact`       | Brief builder options                                             |
+| Export          | Section                                                                 |
+| --------------- | ----------------------------------------------------------------------- |
+| `hero`          | H1 (keyword line), Arabic line, display headline, intro paragraph       |
+| `manifesto`     | Studio statement and the four facts                                     |
+| `services`      | Six service rows (`hue` tints the 3D asteroid on hover)                 |
+| `processPhases` | Four process cards                                                      |
+| `labProjects`   | "Our Work" projects: one full-width project per screen, with screenshot |
+| `plans`         | Pricing packages (also used in JSON-LD offers and `llms.txt`)           |
+| `homeFaqs`      | FAQ (also used in `FAQPage` JSON-LD)                                    |
+| `contact`       | Brief builder options                                                   |
 
 ### Headings with italic emphasis
 
@@ -70,6 +70,31 @@ The route, sitemap entry, metadata, canonical, breadcrumbs, JSON-LD, footer link
 - Never claim things that are not true (addresses, awards, client counts, reviews).
 - Prices: UAE dirhams, state that they exclude 5% VAT.
 
+## Work projects (`labProjects`)
+
+Each project shows a real screenshot of its site in a browser frame. On hover the screenshot scrolls inside the frame, so taller images give a longer preview.
+
+To add or update a project:
+
+1. Capture the site's full page. In Microsoft Edge: open the site, scroll to the bottom once so every animation loads, then press **Ctrl + Shift + S** → **Capture full page** → **Save**.
+2. Crop it to the part that has content (cut any blank area at the bottom), resize it to **1800 px wide**, and export as **WebP** at about 75–80% quality. Aim for under 250 KB.
+3. Save it as `public/work/<name>.webp`.
+4. Add or edit the entry in `src/content/home.ts`:
+
+```ts
+{
+  name: "Project name",
+  kind: "Website",                 // short type label
+  sector: "Fintech",
+  status: "Live",                  // "Live" | "Concept" | "Unofficial concept"
+  url: "https://example.com/",
+  description: "One sentence about the project.",
+  image: { src: "/work/name.webp", width: 1800, height: 1400 },  // the WebP's real size
+}
+```
+
+`width` and `height` must match the image file, so the page reserves the right space while it loads. Use "Unofficial concept" for self-initiated work that uses a real brand's name.
+
 ## Images
 
-There are no photos yet. When adding case studies or team photos, place them in `public/` and use `next/image` with descriptive `alt` text, for example "Homepage design for a Dubai real estate developer", not "image1".
+When adding case studies or team photos, place them in `public/` and use `next/image` with descriptive `alt` text, for example "Homepage design for a Dubai real estate developer", not "image1".

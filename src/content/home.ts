@@ -140,7 +140,7 @@ export const labProjects: LabProject[] = [
     url: "https://velare-tide-concept.vercel.app/",
     description:
       "An interactive 3D showcase for an electric grand tourer, shaped around the one force it can never outrun: the air.",
-    art: "velare",
+    image: { src: "/work/velare.webp", width: 1800, height: 1000 },
   },
   {
     name: "TOKEN2049 Dubai",
@@ -150,7 +150,7 @@ export const labProjects: LabProject[] = [
     url: "https://token2049-dubai.vercel.app/",
     description:
       "An unofficial concept for the crypto conference's Dubai edition, with a live node field, a countdown and a desert at night.",
-    art: "token",
+    image: { src: "/work/token.webp", width: 1800, height: 1250 },
   },
   {
     name: "Fasset UAE",
@@ -160,7 +160,7 @@ export const labProjects: LabProject[] = [
     url: "https://fasset-uae.vercel.app/",
     description:
       "A website concept for a UAE digital asset platform: Bitcoin, tokenized gold and ready-made strategies, made simple.",
-    art: "fasset",
+    image: { src: "/work/fasset.webp", width: 1800, height: 1500 },
   },
   {
     name: "INFINIA Chain",
@@ -170,7 +170,7 @@ export const labProjects: LabProject[] = [
     url: "https://infiniachain.infinialabs.ai/",
     description:
       "The site for a post-quantum digital money platform, with its self-custody wallet and public blockchain explorer.",
-    art: "chain",
+    image: { src: "/work/chain.webp", width: 1800, height: 1150 },
   },
   {
     name: "Arsh Balqees",
@@ -180,7 +180,7 @@ export const labProjects: LabProject[] = [
     url: "https://arsh-balqees.vercel.app/",
     description:
       "A website for an Abu Dhabi signage, print and vehicle branding company, finished like its halo-lit signs.",
-    art: "arsh",
+    image: { src: "/work/arsh.webp", width: 1800, height: 3000 },
   },
   {
     name: "INFINIA Wallet",
@@ -190,7 +190,7 @@ export const labProjects: LabProject[] = [
     url: "https://wallet.infinialabs.ai/",
     description:
       "A self-custodial wallet for the native INF asset, with passkey sign-in, built on the One Infinia Design System.",
-    art: "wallet",
+    image: { src: "/work/wallet.webp", width: 1800, height: 975 },
   },
 ];
 

@@ -20,7 +20,7 @@ import { initPricing } from "./modules/pricing";
 import { initBrief } from "./modules/brief";
 import { initFaq } from "./modules/faq";
 import { initClock } from "./modules/clock";
-import { initLabArt } from "./modules/lab-art";
+import { initWork } from "./modules/work";
 import { initHud } from "./modules/hud";
 import { initIntro } from "./modules/intro";
 import { initAnalytics } from "./modules/analytics";
@@ -76,7 +76,7 @@ export function boot(): () => void {
     initPricing(rt);
     initFaq(rt);
     initClock(rt);
-    initLabArt(rt);
+    initWork(rt);
     initHud(rt);
     initTerminal(rt);
     initRadar(rt);

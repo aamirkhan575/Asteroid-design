@@ -104,7 +104,8 @@ Any element with `data-scene="name"` moves the asteroid to `presetFor(name)` (se
 
 - First Load JS for every route: ~103 kB (React + Next). GSAP and Three.js are loaded afterwards in their own chunks.
 - WebGL quality adapts: lower geometry detail, fewer particles and a lower pixel ratio on mobile.
-- Canvas animations (lab art, radar, wordmark) only run while visible (IntersectionObserver).
+- Canvas animations (footer radar and wordmark) only run while visible (IntersectionObserver).
+- Work screenshots go through `next/image` (AVIF/WebP, responsive sizes, lazy loading).
 - The intro plays in full once per browser session; repeat views get a fast version.
 
 ## Navigation
